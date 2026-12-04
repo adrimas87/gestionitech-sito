@@ -57,8 +57,8 @@ p { margin: 0 0 1em; }
 /* Testata */
 .testata { position: fixed; top: 0; left: 0; right: 0; z-index: 20; transition: background .3s, border-color .3s, backdrop-filter .3s; border-bottom: 1px solid transparent; }
 .testata.scorsa { background: rgba(7, 8, 15, .72); backdrop-filter: blur(16px) saturate(1.4); -webkit-backdrop-filter: blur(16px) saturate(1.4); border-bottom-color: var(--bordo); }
-.testata-riga { display: flex; align-items: center; justify-content: space-between; height: 76px; }
-.marchio img { height: 40px; width: auto; }
+.testata-riga { display: flex; align-items: center; justify-content: space-between; height: 128px; }
+.marchio img { height: 116px; width: auto; }
 .menu { display: flex; align-items: center; gap: 34px; }
 .menu a { color: var(--testo); text-decoration: none; font-weight: 500; font-size: .94rem; transition: color .2s; }
 .menu a:hover { color: var(--titolo); }
@@ -75,7 +75,7 @@ p { margin: 0 0 1em; }
 .menu .pulsante { padding: 10px 20px; }
 
 /* Apertura */
-.apertura { min-height: 100vh; display: flex; align-items: center; padding: 130px 0 80px; }
+.apertura { min-height: 100vh; display: flex; align-items: center; padding: 170px 0 80px; }
 .apertura-griglia { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
 .etichetta-pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px; border-radius: 999px; border: 1px solid var(--bordo-forte); background: var(--superficie); font-size: .82rem; font-weight: 500; color: var(--titolo); margin-bottom: 28px; }
 .punto { width: 8px; height: 8px; border-radius: 50%; background: #34D399; box-shadow: 0 0 0 0 rgba(52,211,153,.6); animation: pulsa 2s infinite; }
@@ -188,12 +188,14 @@ p { margin: 0 0 1em; }
   .menu-apri:checked + .menu-pulsante span { background: transparent; }
   .menu-apri:checked + .menu-pulsante span::before { transform: translateY(6px) rotate(45deg); }
   .menu-apri:checked + .menu-pulsante span::after { transform: translateY(-6px) rotate(-45deg); }
-  .menu { position: absolute; top: 76px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 10px 22px 24px; background: rgba(7,8,15,.96); backdrop-filter: blur(16px); border-bottom: 1px solid var(--bordo); transform: translateY(-12px); opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; }
+  .menu { position: absolute; top: 96px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 10px 22px 24px; background: rgba(7,8,15,.96); backdrop-filter: blur(16px); border-bottom: 1px solid var(--bordo); transform: translateY(-12px); opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; }
   .menu a { padding: 14px 0; font-size: 1rem; border-bottom: 1px solid var(--bordo); }
   .menu .pulsante { justify-content: center; margin-top: 16px; border-bottom: 1px solid var(--bordo-forte); }
   .menu-apri:checked ~ .menu { opacity: 1; transform: none; pointer-events: auto; }
   .testata:has(.menu-apri:checked) { background: rgba(7,8,15,.96); }
-  .apertura { padding: 110px 0 60px; min-height: auto; }
+  .apertura { padding: 130px 0 60px; min-height: auto; }
+  .testata-riga { height: 96px; }
+  .marchio img { height: 80px; }
   .bento, .percorso, .pilastri { grid-template-columns: 1fr; }
   .scheda.grande, .scheda.larga { grid-column: auto; }
   .scheda.larga { grid-template-columns: 1fr; }
