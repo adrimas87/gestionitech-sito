@@ -4,9 +4,9 @@ LIV = [0.07, 0.15, 0.25, 0.35, 0.45, 0.55, 0.65, 0.78, 0.9]
 def livello(v):
     return min(range(len(LIV)), key=lambda i: abs(LIV[i] - v))
 
-def blocco(nome, seed, rows=26, ncol=24):
+def blocco(nome, seed, rows=28, ncol=24):
     random.seed(seed)
-    frase = list("GESTIONI TECH")
+    frase = list("GESTIONI TECH ")
     defs, cols, fermi = [], [], []
     step = 36.0 / rows
     for c in range(ncol):
@@ -37,7 +37,7 @@ def blocco(nome, seed, rows=26, ncol=24):
         sp = round((-delay / dur) * 36, 2)
         fermi.append(f'<g transform="translate(0 {sp})">{u}</g>')
     return ('\n'.join(defs)
-            + f'\n<g id="{nome}" font-size="1.3">' + ''.join(cols) + '</g>'
-            + f'\n<g id="{nome}Fermo" font-size="1.3">' + ''.join(fermi) + '</g>')
+            + f'\n<g id="{nome}" font-size="1.22">' + ''.join(cols) + '</g>'
+            + f'\n<g id="{nome}Fermo" font-size="1.22">' + ''.join(fermi) + '</g>')
 
 print(blocco('pF', 11))
